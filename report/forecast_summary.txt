@@ -1,0 +1,55 @@
+======================================================================
+FORECASTING RESULTS SUMMARY
+======================================================================
+
+Assumptions:
+  - ARIMA model with automatic order selection
+  - Prophet with weekly + yearly seasonality (if available)
+  - 90-day forecast horizon
+  - 95% confidence intervals
+  - Data assumed continuous (gaps interpolated)
+
+
+--------------------------------------------------
+TARGET: CBP Custody
+--------------------------------------------------
+  Stationarity (ADF test):
+    Test Statistic: -2.7092
+    P-value: 0.0725
+    Stationary: No
+  ARIMA Order: (5, 1, 2)
+    AIC: 10706.69
+    Forecast Mean (next 30d): 30
+    Forecast Mean (next 90d): 32
+  Prophet:
+    Forecast Mean (next 90d): -10
+
+--------------------------------------------------
+TARGET: HHS Care
+--------------------------------------------------
+  Stationarity (ADF test):
+    Test Statistic: -1.2981
+    P-value: 0.63
+    Stationary: No
+  ARIMA Order: (5, 1, 2)
+    AIC: 13028.61
+    Forecast Mean (next 30d): 2,484
+    Forecast Mean (next 90d): 2,484
+  Prophet:
+    Forecast Mean (next 90d): 899
+
+--------------------------------------------------
+TARGET: Total System Load
+--------------------------------------------------
+  Stationarity (ADF test):
+    Test Statistic: -1.2125
+    P-value: 0.6682
+    Stationary: No
+  ARIMA Order: (5, 1, 2)
+    AIC: 13115.36
+    Forecast Mean (next 30d): 2,482
+    Forecast Mean (next 90d): 2,482
+  Prophet:
+    Forecast Mean (next 90d): 980
+
+======================================================================

@@ -1,0 +1,37 @@
+======================================================================
+SYSTEM PRESSURE ANALYSIS REPORT
+======================================================================
+
+High-Pressure Windows Detected: 4
+  1. 2023-03-31 -> 2023-04-11 (12d, avg load: 8,285, peak: 8,420)
+  2. 2023-05-03 -> 2023-05-26 (24d, avg load: 8,619, peak: 9,084)
+  3. 2023-08-08 -> 2024-01-27 (173d, avg load: 10,280, peak: 11,762)
+  4. 2024-01-31 -> 2024-03-30 (60d, avg load: 8,778, peak: 9,327)
+
+Capacity Relief Periods Detected: 2
+  1. 2025-03-01 -> 2025-05-30 (91d, avg load: 2,309)
+  2. 2025-06-28 -> 2025-12-21 (177d, avg load: 2,234)
+
+Current Metrics (as of 2025-12-21):
+  Care Load Volatility Index: 0.449
+  Backlog Accumulation Rate (14d): 14.0
+  Discharge Offset Ratio (14d): 1.267
+
+METRIC EXPLANATIONS:
+--------------------------------------------------
+Care Load Volatility Index (CLVI):
+  Measures the erratic nature of system load changes.
+  High CLVI = unpredictable load swings, harder to plan.
+  Low CLVI  = stable, predictable load patterns.
+
+Backlog Accumulation Rate (BAR):
+  Sum of excess intake over a 14-day window.
+  High BAR = system accumulating children faster than discharging.
+  Low BAR  = system maintaining balance.
+
+Discharge Offset Ratio (DOR):
+  Ratio of discharges to incoming transfers.
+  DOR > 1.0 = system reducing load (discharging faster).
+  DOR < 1.0 = system growing (intake exceeds discharge).
+  DOR = 1.0 = perfectly balanced.
+======================================================================

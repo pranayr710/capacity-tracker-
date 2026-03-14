@@ -1,0 +1,58 @@
+======================================================================
+DATA QUALITY REPORT
+======================================================================
+
+Dataset Shape: 1075 rows x 6 columns
+Date Range: 2023-01-12 to 2025-12-21
+Total Duration: 1074 days
+
+Duplicate Rows Removed: 0
+Missing Values After Cleaning: 0
+
+Date Gaps (>4 days): 6
+  2023-01-12 -> 2023-01-22 (10 days)
+  2023-03-02 -> 2023-03-07 (5 days)
+  2023-08-10 -> 2023-08-16 (6 days)
+  2024-08-22 -> 2024-08-27 (5 days)
+  2025-05-22 -> 2025-05-27 (5 days)
+  2025-06-10 -> 2025-06-17 (7 days)
+
+Constraint Violation - Transfer Exceeds Custody: 86 cases
+  Date: 2023-01-24
+  Date: 2023-01-25
+  Date: 2023-02-02
+  Date: 2023-02-22
+  Date: 2023-02-23
+
+Constraint Violation - Discharge Exceeds Care: 0 cases
+
+======================================================================
+SUMMARY STATISTICS
+======================================================================
+
+  CBP Apprehended:
+    Mean: 93.0  |  Median: 99
+    Min: 0  |  Max: 333
+    Std Dev: 73.0
+
+  CBP Custody:
+    Mean: 169.5  |  Median: 189
+    Min: 7  |  Max: 531
+    Std Dev: 125.7
+
+  CBP Transferred Out:
+    Mean: 128.3  |  Median: 153
+    Min: 0  |  Max: 440
+    Std Dev: 97.8
+
+  HHS Care:
+    Mean: 6,081.3  |  Median: 6,448
+    Min: 1,972  |  Max: 11,516
+    Std Dev: 2,838.8
+
+  HHS Discharged:
+    Mean: 184.9  |  Median: 188
+    Min: 0  |  Max: 505
+    Std Dev: 134.5
+
+======================================================================
